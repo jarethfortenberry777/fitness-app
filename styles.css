@@ -1,0 +1,101 @@
+/* ================= GENERAL PAGE STYLE ================= */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #222;
+}
+
+section {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+}
+
+/* ================= INPUTS ================= */
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0 15px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+/* ================= BUTTONS ================= */
+
+button {
+    padding: 10px 15px;
+    margin: 5px 5px 5px 0;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* ================= WORKOUT DISPLAY ================= */
+
+#workoutDisplay div {
+    padding: 10px;
+    background: #f9fafc;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #ddd;
+}
+
+/* ================= SUMMARY SECTION ================= */
+
+#weeklySummary {
+    padding: 10px;
+    background: #f9fafc;
+    border-radius: 5px;
+}
+
+/* ================= CANVAS GRAPH ================= */
+
+canvas {
+    width: 100% !important;
+    max-height: 300px;
+    background: #ffffff;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+/* ================= RESPONSIVE DESIGN ================= */
+
+@media (min-width: 768px) {
+    body {
+        max-width: 800px;
+        margin: auto;
+    }
+
+    #button-section {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    button {
+        flex: 1;
+    }
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fitness Tracker App</title>
+
+    <!-- Makes the app responsive on phones -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Link to CSS file -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <h1>Fitness Tracker</h1>
+
+    <!-- ================= PROFILE SECTION ================= -->
+    <section id="profile-section">
+        <h2>User Profile</h2>
+
+        <label>Name:</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <label>Weight (lbs):</label>
+        <input type="number" id="weight" placeholder="Enter weight">
+
+        <label>Training Days Per Week:</label>
+        <select id="trainingDays">
+            <option value="2">2 Days</option>
+            <option value="3">3 Days</option>
+            <option value="4">4 Days</option>
+            <option value="5">5 Days</option>
+            <option value="6">6 Days</option>
+        </select>
+
+        <label>Goal:</label>
+        <select id="goal">
+            <option value="gain">Gain Muscle</option>
+            <option value="maintain">Maintain</option>
+            <option value="tone">Conditioning / Tone</option>
+        </select>
+    </section>
+
+    <!-- ================= BUTTONS ================= -->
+    <section id="button-section">
+        <button id="generateBtn">Generate Workout</button>
+        <button id="saveBtn">Save Workout</button>
+        <button id="clearBtn">Clear Workout</button>
+        <button id="summaryBtn">Weekly Summary</button>
+    </section>
+
+    <!-- ================= WORKOUT DISPLAY ================= -->
+    <section id="workout-section">
+        <h2>Generated Workout</h2>
+        <div id="workoutDisplay"></div>
+    </section>
+
+    <!-- ================= PROGRESS GRAPH AREA ================= -->
+    <section id="progress-section">
+        <h2>Progress</h2>
+        <canvas id="progressChart"></canvas>
+    </section>
+
+    <!-- ================= WEEKLY SUMMARY ================= -->
+    <section id="summary-section">
+        <h2>Weekly Summary</h2>
+        <div id="weeklySummary"></div>
+    </section>
+
+    <!-- Link to JavaScript file -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
